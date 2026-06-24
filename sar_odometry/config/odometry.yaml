@@ -1,0 +1,19 @@
+udp_odometry_node:
+  ros__parameters:
+    udp_bind_address: "0.0.0.0"
+    udp_port: 5005
+
+    counts_per_revolution: 1056.0
+    wheel_diameter_m: 0.060
+    distance_calibration: 0.8701
+
+    motor_a_forward_sign: -1.0
+    motor_b_forward_sign:  1.0
+    motor_a_is_right_whee: true
+
+    heading_sign: -1.0
+
+    odom_frame: "odom"
+    base_frame: "base_link"
+    publish_tf: true
+    require_imu_ready: true

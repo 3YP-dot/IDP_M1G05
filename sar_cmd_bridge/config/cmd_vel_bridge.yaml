@@ -1,0 +1,9 @@
+cmd_vel_udp_bridge:
+  ros__parameters:
+    esp32_ip: "10.221.48.100"
+    esp32_port: 5007
+    cmd_vel_topic: "/cmd_vel"
+    send_rate_hz: 20.0
+    stale_timeout_s: 0.35
+    max_linear_mps: 0.20
+    max_angular_rps: 1.00
