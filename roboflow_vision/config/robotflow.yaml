@@ -1,0 +1,8 @@
+roboflow_detector:
+  ros__parameters:
+    input_topic: "/camera/image_raw/compressed"
+    server_url: "http://127.0.0.1:9001"
+    model_id: "human-dataset-v2/6"
+    confidence: 0.40
+    maximum_fps: 5.0
+    show_window: true
