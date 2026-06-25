@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../ESP32/try"
+		},
+		{
+			"name": "ESP32S3_Blink",
+			"path": "../../.."
+		}
+	],
+	"settings": {}
+}

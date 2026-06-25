@@ -1,0 +1,34 @@
+For motor
+
+#define PWM_A   36
+#define DIR2_A  37
+#define DIR1_A  38
+
+#define PWM_B   39
+#define DIR1_B  40
+#define DIR2_B  41
+
+--motor wire with drawing is the one closer to motor driver
+
+
+For encoder
+motoA_encA  18
+motoA_encB  8
+
+motoB_encA 16
+motoB_encB 17
+
+For imu
+
+#define IMU_SDA 11
+#define IMU_SCL 12
+
+For servo
+
+#define SERVO_HORIZONTAL_PIN 6  servo 1
+#define SERVO_VERTICAL_PIN   7  servo 2
+
+RGB
+
+#define RGB_PIN 48
+
